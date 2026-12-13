@@ -6,7 +6,7 @@ return {
 		priority = 1000,
 		config = function(_, opts)
 			require("onedark").setup(opts)
-			vim.cmd.colorscheme("onedark")
+			-- vim.cmd.colorscheme("monoglow")
 		end,
 		opts = {
 			style = "dark",
@@ -21,6 +21,11 @@ return {
 	},
 	{
 		"wnkz/monoglow.nvim",
-		opts = {},
+		lazy = false,
+		priority = 1000,
+		config = function(_, opts)
+			require("monoglow").setup(opts)
+			vim.cmd.colorscheme("monoglow")
+		end,
 	},
 }

@@ -7,7 +7,7 @@ autocmd("TextYankPost", {
 	desc = "Highlight text on yank",
 	pattern = "*",
 	callback = function()
-		vim.hl.on_yank({
+		vim.hl.hl_op({
 			higroup = "CurSearch",
 			timeout = 150,
 			on_visual = true,
